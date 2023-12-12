@@ -9,3 +9,8 @@ This game consists of walking around the house and looking for clues to find out
 * [rodrigogreg](https://github.com/rodgreg02)
 * [pedrobarge](https://github.com/PedroBarge)
 * [brunataketsuma](https://github.com/tataket)
+
+## Technologies
+> VCS - Git/Git Hub
+
+
