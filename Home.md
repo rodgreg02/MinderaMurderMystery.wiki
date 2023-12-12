@@ -1,1 +1,2 @@
-Welcome to the MinderaMurderMystery wiki!
+
+https://github.com/rodgreg02/MinderaMurderMystery
